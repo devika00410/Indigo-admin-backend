@@ -27,6 +27,7 @@ app.use((req, res, next) => {
 
 app.use('/api/admin', require('./routes/adminRoutes'))
 app.use('/api/application', require('./routes/applicationRoutes'))  
+app.use('/api/jobs', require('./routes/jobRoutes'))  
 app.use('/api/contact', require('./routes/contactRoutes'))
 app.use('/api/subscribe', require('./routes/subscribeRoutes'));
 

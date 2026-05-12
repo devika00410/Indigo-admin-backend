@@ -4,10 +4,10 @@ const router = express.Router()
 
 
 
-router.post('/',submitContact)
-router.get('/',getSubmissions)
-router.get('/:id',getSubmissionsById)
-router.put('/:id',updateSubmissionStatus)
-router.delete('/:id',deleteSubmission)
+router.post('/contact',submitContact)
+router.get('/contact',getSubmissions)
+router.get('/contact/:id',getSubmissionsById)
+router.put('/contact/:id',updateSubmissionStatus)
+router.delete('/contact/:id',deleteSubmission)
 
 module.exports = router
