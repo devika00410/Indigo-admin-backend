@@ -6,10 +6,10 @@ const {submitApplication,getApplications,getApplicationById,updateStatus,deleteA
 
 
 console.log("APPLICATION ROUTES LOADED")
-router.post('/submit',submitApplication)
+router.post('/',submitApplication)
 
-router.get('/applications', getApplications)
-router.get('/applications/:id', getApplicationById)
+router.get('/', getApplications)
+router.get('/:id', getApplicationById)
 router.put('/status/:id', updateStatus)
 router.delete('/delete/:id',  deleteApplication)
 

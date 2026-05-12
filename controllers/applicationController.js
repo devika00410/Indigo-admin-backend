@@ -47,7 +47,7 @@ const getApplicationById = async(req, res) => {
         }
         res.status(200).json({
             code:200,
-            data:applications,
+            data:application,
             message:"Applications fetched successfully"
         })
     } catch(error){

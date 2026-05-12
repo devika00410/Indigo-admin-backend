@@ -91,7 +91,7 @@ const getSubmissionsById = async (req, res) => {
         })
     } catch (error) {
         res.status(400).json({
-            code: 401,
+            code: 400,
             data: null,
             message: "Submissions fetched failed"
         })
