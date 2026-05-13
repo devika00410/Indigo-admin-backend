@@ -1,13 +1,20 @@
 const express = require('express')
 const router = express.Router()
-const {getJobs, getJobsById,createJobs,updateJobs,toggleJobStatus,deleteJob} = require('../controllers/jobController')
 
+const {
+  getJobs,
+  getJobsById,
+  createJobs,
+  updateJobs,
+  toggleJobStatus,
+  deleteJob
+} = require('../controllers/jobController')
 
-router.get('/jobs', getJobs)
-router.get('/jobs/:id', getJobsById)
+router.get('/', getJobs)
+router.get('/:id', getJobsById)
 
-router.post('/admin',createJobs)
-router.put('/admin/:id',updateJobs)
-router.delete('/admin/:id',deleteJob)
+router.post('/admin', createJobs)
+router.put('/admin/:id', updateJobs)
+router.delete('/admin/:id', deleteJob)
 
 module.exports = router

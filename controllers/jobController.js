@@ -47,7 +47,7 @@ const createJobs = async (req, res) => {
 
 const updateJobs = async (req, res) => {
     try {
-        const jobs = Job.findByIdAndUpdate(req.params.id, req.body, { new: true })
+        const jobs = await Job.findByIdAndUpdate(req.params.id, req.body, { new: true })
         // if (!job) return res.status(500).json({ message: 'Job not found' })
 
         if (!jobs) return res.status(404).json({

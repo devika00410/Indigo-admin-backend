@@ -6,7 +6,7 @@ dotenv.config();
 
 const cors = require('cors')
 const connectDB = require('./Config/db')
-const PORT = process.env.PORT || 3000;
+const PORT = process.env.PORT || 3001;
 
 console.log('ENV CHECK:', process.env.MONGODB_URI ? 'URI loaded' : 'URI MISSING')
 console.log('PORT:', process.env.PORT)
